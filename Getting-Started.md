@@ -1,4 +1,4 @@
-### 1. Load dependencies
+### 1. Load dependency files
 * Script - [jQuery](https://github.com/jquery/jquery) 1.11.0 or later
 * Script - [tui-code-snippet](https://github.com/nhnent/tui.code-snippet) 1.2.5 or later
 

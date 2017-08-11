@@ -32,5 +32,4 @@ var instance = new tui.TimePicker('#timepicker-wrapper', {
 });
 ```
 
-### 4. References
-* [API & Examples](https://nhnent.github.io/tui.time-picker/latest)
+You can see the detail information at the [API & Examples](https://nhnent.github.io/tui.time-picker/latest)
